@@ -1,0 +1,112 @@
+[
+  {
+    "_id": "69985ff7f0ccfcaf57ef5250",
+    "adminId": {
+      "_id": "6998597c2d0685535ce79546",
+      "name": "anusha",
+      "phone": "8555831614"
+    },
+    "day": "Friday",
+    "__v": 0,
+    "breakfast": "Puri, Puri Curry",
+    "dinner": "Egg Fried Rice, Veg Fried Rice, Perugu Chutney",
+    "lunch": "Rice, Brinjal Curry, Sambar, Curd, Chutney"
+  },
+  {
+    "_id": "6998784cf0ccfcaf57ef5275",
+    "adminId": {
+      "_id": "699875fdbc9f25d85fe766ea",
+      "phone": "7676443789"
+    },
+    "day": "Sunday",
+    "__v": 0,
+    "breakfast": "Poha & Tea",
+    "dinner": "Roti & Veg",
+    "lunch": "Rice, Dal & Sabzi"
+  },
+  {
+    "_id": "6998784cf0ccfcaf57ef5276",
+    "adminId": {
+      "_id": "699875fdbc9f25d85fe766ea",
+      "phone": "7676443789"
+    },
+    "day": "Monday",
+    "__v": 0,
+    "breakfast": "Poha & Tea",
+    "dinner": "Roti & Veg",
+    "lunch": "Rice, Dal & Sabzi"
+  },
+  {
+    "_id": "6998784cf0ccfcaf57ef5277",
+    "day": "Tuesday",
+    "adminId": {
+      "_id": "699875fdbc9f25d85fe766ea",
+      "phone": "7676443789"
+    },
+    "__v": 0,
+    "breakfast": "Poha & Tea",
+    "dinner": "Roti & Veg",
+    "lunch": "Rice, Dal & Sabzi"
+  },
+  {
+    "_id": "6998784cf0ccfcaf57ef5278",
+    "day": "Wednesday",
+    "adminId": {
+      "_id": "699875fdbc9f25d85fe766ea",
+      "phone": "7676443789"
+    },
+    "__v": 0,
+    "breakfast": "Poha & Tea",
+    "dinner": "Roti & Veg",
+    "lunch": "Rice, Dal & Sabzi"
+  },
+  {
+    "_id": "6998784cf0ccfcaf57ef5279",
+    "day": "Thursday",
+    "adminId": {
+      "_id": "699875fdbc9f25d85fe766ea",
+      "phone": "7676443789"
+    },
+    "__v": 0,
+    "breakfast": "Poha & Tea",
+    "dinner": "Roti & Veg",
+    "lunch": "Rice, Dal & Sabzi"
+  },
+  {
+    "_id": "6998784df0ccfcaf57ef527a",
+    "adminId": {
+      "_id": "699875fdbc9f25d85fe766ea",
+      "phone": "7676443789"
+    },
+    "day": "Saturday",
+    "__v": 0,
+    "breakfast": "Poha & Tea",
+    "dinner": "Roti & Veg",
+    "lunch": "Rice, Dal & Sabzi"
+  },
+  {
+    "_id": "6998784df0ccfcaf57ef527b",
+    "adminId": {
+      "_id": "699875fdbc9f25d85fe766ea",
+      "phone": "7676443789"
+    },
+    "day": "Friday",
+    "__v": 0,
+    "breakfast": "Poha & Tea",
+    "dinner": "Roti & Veg",
+    "lunch": "Rice, Dal & Sabzi"
+  },
+  {
+    "_id": "699ae0d8f0ccfcaf57ef660f",
+    "adminId": {
+      "_id": "699ae0a9962117c11bf23538",
+      "name": "Aswanth",
+      "phone": "9381097099"
+    },
+    "day": "Friday",
+    "__v": 0,
+    "breakfast": "Puri, Puri Curry",
+    "dinner": "Egg Fried Rice, Veg Fried Rice, Perugu Chutney",
+    "lunch": "Rice, Brinjal Curry, Sambar, Curd, Chutney"
+  }
+]

@@ -1,0 +1,14 @@
+Connected to DB
+--- Users ---
+ID: 6998597c2d0685535ce79546, Name: "anusha", Phone: "8555831614", Role: "admin", Length: 10
+ID: 699875fdbc9f25d85fe766ea, Name: "undefined", Phone: "7676443789", Role: "resident", Length: 10
+ID: 699ae0a9962117c11bf23538, Name: "Aswanth", Phone: "9381097099", Role: "admin", Length: 10
+ID: 699d6c4e56cf665a8df9d00b, Name: "test", Phone: "5555555555", Role: "resident", Length: 10
+ID: 699d72c856cf665a8df9d2d0, Name: "aaaa", Phone: "9639639639", Role: "resident", Length: 10
+ID: 699d79ca56cf665a8df9d51a, Name: "tests", Phone: "0000000000", Role: "resident", Length: 10
+
+--- Rooms & Beds ---
+Room: 101A, CreatedBy: 6998597c2d0685535ce79546
+  Bed: 1, Resident: "dfdf", Phone: "5555555555", Length: 10
+  Bed: 2, Resident: "aaa", Phone: "9639639639", Length: 10
+  Bed: 3, Resident: "test", Phone: "0000000000", Length: 10
